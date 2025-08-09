@@ -1,0 +1,100 @@
+*{
+     margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aliceblue;
+    padding: 50px;
+}
+
+.login_container{
+    max-width: max-content;
+    margin: auto;
+    padding: 20px;
+    margin-top: 60px;
+    
+}
+
+h1{
+    font-size: 56px;
+}
+
+p{
+    font-size: 19px;
+}
+
+.title{
+    flex: 5;
+    min-width: none;
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 50px;;
+    
+}
+
+.login{
+    flex: 5;
+    min-width: none;
+    width: 100%;
+    background-color:rgba(5, 35, 50, 0.993); /*0.957*/
+    padding: 20px;
+    border-radius: 10px;
+    
+}
+
+.login form{
+    display: flex;
+    flex-direction: column;
+}
+
+.flex_container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+   
+
+
+
+.forgot_password{
+    color: #fff;
+    text-align: center;
+}
+
+.login input{
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login button{
+    padding: 10px;
+    background-color: rgb(21, 58, 221);
+    color: white;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.login button:hover{
+    background-color: rgb(93, 104, 171);
+
+}
+
+@media (max-width: 768px) {
+    .flex_container{
+        flex-direction: column;
+    }
+    .title, .login{
+        width: 100%;
+    }
+} 
+    
